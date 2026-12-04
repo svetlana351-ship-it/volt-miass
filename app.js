@@ -44,3 +44,12 @@
   const y = document.getElementById('year');
   if (y) y.textContent = String(new Date().getFullYear());
 })();
+
+// Меню на телефоне закрывается после выбора раздела
+(function () {
+  const menu = document.querySelector('.menu');
+  if (!menu) return;
+  menu.addEventListener('click', function (e) {
+    if (e.target.closest('a')) menu.open = false;
+  });
+})();

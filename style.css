@@ -130,7 +130,7 @@ summary { cursor: pointer; }
 .menu summary::-webkit-details-marker { display: none; }
 .menu summary:hover { border-color: var(--accent); color: var(--accent); }
 .menu nav {
-  position: absolute; right: 0; top: calc(100% + 10px); z-index: 30;
+  position: absolute; right: 0; top: calc(100% + 16px); z-index: 30;
   display: flex; flex-direction: column; min-width: 184px; padding: 8px;
   background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
   box-shadow: 0 22px 44px rgb(0 0 0 / .5);
@@ -380,6 +380,18 @@ summary { cursor: pointer; }
   .facts li + li { padding-left: 16px; }
   .facts li:nth-child(3) { border-left: 0; padding-left: 0; }
   .facts li:nth-child(n + 3) { border-top: 1px solid var(--line); }
+}
+
+@media (max-width: 900px) {
+  /* шапка закреплена на планшете и телефоне */
+  .header {
+    position: sticky;
+    top: 0;
+    z-index: 60;
+    background: var(--bg);
+    box-shadow: 0 1px 0 var(--line);
+  }
+  html { scroll-padding-top: 96px; }
 }
 
 @media (max-width: 760px) {
